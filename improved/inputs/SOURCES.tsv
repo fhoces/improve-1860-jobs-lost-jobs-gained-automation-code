@@ -1,0 +1,14 @@
+file	public address	date	sha256
+made-up/activity_capability.csv	made up by test/make_fake.py, seed 1860 (not data)	2026-12-28	f82aa3f4c0df69e652725cf0f130830e63f10507094ad84e4cb711cb70cdb157
+made-up/capability_progression.csv	made up by test/make_fake.py, seed 1860 (not data)	2026-12-28	ce6173b5bf402521efb26236030849b50f75f9dbee5b75c20703152dae912494
+made-up/capability_tech_level.csv	made up by test/make_fake.py, seed 1860 (not data)	2026-12-28	f6b3a52f050f1e18fc2727c2a8eeef36f34bbadfc74b9266e1be2e71c7768d48
+made-up/country_wages.csv	made up by test/make_fake.py, seed 1860 (not data)	2026-12-28	d7456336bdc70033dc86872fe7b3f70c22059bd7d617f6d12529dbb83fa91642
+made-up/occupation_activity.csv	made up by test/make_fake.py, seed 1860 (not data)	2026-12-28	134acc02e86d87805104a16e1bbcadb467d6b08b28d282da2f1b7c61a246dfdc
+made-up/occupation_employment.csv	made up by test/make_fake.py, seed 1860 (not data)	2026-12-28	64adb26ea4d3f346006f103e400c309e74d21df81a8770f6a2487e390521d54e
+made-up/solutions.csv	made up by test/make_fake.py, seed 1860 (not data)	2026-12-28	1e4720ff427f8ecbe47c44be082551aeedd5d86d4b31bcc57422e5527d89d9d7
+real: occupation_activity.csv	O*NET 2014 database (release 18.x), onetcenter.org; frequency per activity is not a field of O*NET (see report)	not obtained	
+real: occupation_employment.csv	BLS Occupational Employment Statistics, national, May 2014, bls.gov (refuses scripts: for the browser)	not obtained	
+real: activity_capability.csv, capability_tech_level.csv, capability_progression.csv, solutions.csv	the authors' ratings, timelines and solution records, not published	not obtained	
+real: country_wages.csv	McKinsey Global Growth Model wages to 2030 and proxies, not published	not obtained	
+report read: Jobs lost, jobs gained (December 2017)	mckinsey.com (refused the script; census copy)	2026-12-04	a982e10788a536a1e85f3a9125cda049f08da0606720349708c6abfd241fd4f4
+report read: A future that works (January 2017), full report	mckinsey.com (census copy)		442c28d25b9f764c3038f740d89eddf7b747f3c369c8c703f3b8d6a3b110efcf

@@ -1,0 +1,55 @@
+{
+  "base_year": 2016,
+  "target_year": 2030,
+  "us_country": "United States",
+  "hardware_capabilities": ["sensory_perception", "fine_motor_skills", "gross_motor_skills", "mobility"],
+  "scenarios": {
+    "earliest": {"timeline_column": "year_earliest", "dev_percentile": 25, "hardware_cost_share": 0.20, "software_cost_share": 0.00, "bass_t50": 5, "bass_t90": 8},
+    "latest": {"timeline_column": "year_latest", "dev_percentile": 75, "hardware_cost_share": 0.70, "software_cost_share": 0.20, "bass_t50": 16, "bass_t90": 28}
+  },
+  "cost_share_rule": "scenario_ends",
+  "cost_decline_hardware": 0.16,
+  "cost_decline_software": 0.053,
+  "cost_decline_start": "solution_year",
+  "earliest_dev_zero_if_feasible_today": false,
+  "percentile_method": "linear",
+  "adoption_curve": "bass",
+  "adoption_ceiling": 1.0,
+  "midpoint_rule": "average_of_shares",
+  "activity_wage_within_us": "max",
+  "potential_438": {
+    "time_exponent": 3.89,
+    "hours_per_year": 2080,
+    "missing_frequency": "drop",
+    "automatable_rule": "all",
+    "split_employment": "equal",
+    "allow_unmatched": false
+  },
+  "_places": {
+    "base_year": "Jobs lost, jobs gained, technical appendix, printed page 131: 2016 as the starting point",
+    "target_year": "Jobs lost, jobs gained, printed pages 29 and 131: adoption through 2030",
+    "us_country": "the country of the main number; its row of country_wages.csv gives the US wage growth",
+    "hardware_capabilities": "A future that works, technical appendix, printed page 125: sensory perception, fine motor skills and dexterity, gross motor skills, mobility make a solution hardware; names must match the capability columns",
+    "scenarios": "A future that works: timelines p. 124; 25th and 75th percentile p. 124 and p. 73; cost ranges p. 125 (which end goes with which scenario is not stated); 50 and 90 percent adoption times p. 75 and p. 127 (pairing fast with fast is our reading)",
+    "cost_share_rule": "not stated; scenario_ends = earliest low end, latest high end; range_middle = middle of each range in both",
+    "cost_decline_hardware": "A future that works, printed page 125: 16 percent a year",
+    "cost_decline_software": "A future that works, printed page 125: 5.3 percent a year",
+    "cost_decline_start": "not stated; solution_year = initial cost at the solution year then declines; base_year = initial cost at 2016",
+    "earliest_dev_zero_if_feasible_today": "A future that works, Box 5, printed page 78 (trucks); the appendix rule (p. 124) is the default",
+    "percentile_method": "not stated; numpy percentile method",
+    "adoption_curve": "A future that works, printed page 127: Bass diffusion; instant = full adoption at the economic feasibility year (limit case for tests only)",
+    "adoption_ceiling": "A future that works, printed page 127 mentions a saturation value, not given; 1 = all hours of the activity",
+    "midpoint_rule": "Jobs lost, jobs gained, notes on printed pages 10 and 88: midpoint of earliest and latest automation adoption",
+    "potential_438": "row 438 improvement, settings unchanged (see its report)",
+    "activity_wage_within_us": "A future that works, printed page 125: initial cost from the highest hourly wage of the activity across all countries; the wage of an activity within a country is not defined. max = the highest US wage among occupations doing it; employment_mean = their employment-weighted mean. Either is then scaled by the highest country wage level (added at the second check)"
+  },
+  "_fixed": {
+    "wages_2014_as_2016": ["BLS May 2014 mean hourly wage used as the 2016 wage", "Jobs lost, jobs gained, printed page 131: 2014 data projected into a 2016 baseline; the projection is not described"],
+    "activity_wage_across_countries": ["the activity wage within the US (switch activity_wage_within_us) times the highest country wage level at that year; every country has the US wage structure", "A future that works, printed page 125: the initial cost is a share of the highest hourly wage of the activity in any modeled country"],
+    "parity_per_occupation": ["economic feasibility per occupation and activity in the US", "A future that works, Box 5, printed page 78"],
+    "bass_parameters": ["solved from the printed 50 and 90 percent times", "A future that works, printed page 127: fitted by least squares to 16 historical curves, values not printed"],
+    "continuous_time": ["years are continuous: percentiles, parity and adoption times are not rounded to whole years", "not stated; Exhibit 19 of A future that works (printed page 79) plots adoption by year (added at the second check)"],
+    "no_sectors": ["one national wage and one employment per occupation", "A future that works, printed page 124: the model covers more than 800 occupations across 19 sectors; whether wages or adoption differ by sector is not stated (added at the second check)"],
+    "share_without_labor_force": ["share of hours, no 2030 labor force needed", "Jobs lost, jobs gained, printed page 132: today's occupation mix in 2030"]
+  }
+}

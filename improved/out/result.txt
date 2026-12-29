@@ -1,0 +1,13 @@
+share of US work hours automated by 2030 (employee weighted)
+  earliest: 0.210066
+  latest: 0.002806
+  midpoint: 0.106436
+earliest: Bass p=0.019895 q=0.704498; activities with a solution by 2030: 1009; occupation-activity pairs economically feasible: 9803 of 20263
+latest: Bass p=0.010859 q=0.167889; activities with a solution by 2030: 438; occupation-activity pairs economically feasible: 1839 of 20263
+occupations: 820
+activities: 2000
+blank_frequency_rows: 633
+hardware_activities: 1528
+feasible_today_activities: 438
+onet_without_employment: 0
+soc_without_activities: 0

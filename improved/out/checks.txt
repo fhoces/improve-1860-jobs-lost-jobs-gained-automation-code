@@ -1,0 +1,22 @@
+result	check	detail
+PASSED	T1 toy earliest	code 0.7777605162 hand 0.7777605162
+PASSED	T1 toy latest	code 0.0453177464 hand 0.0453177464
+PASSED	T1 toy midpoint	code 0.4115391313 hand 0.4115391313
+PASSED	T2 min over capabilities: T1 fails	planted earliest 0.879243 latest 0.045318 vs hand 0.777761 0.045318
+PASSED	T3 adoption clock at the solution year: T1 fails	planted earliest 0.777761 latest 0.089097 vs hand 0.777761 0.045318
+PASSED	T4 hardware rule all instead of any: T1 fails	planted earliest 0.777761 latest 0.089097 vs hand 0.777761 0.045318
+PASSED	T5 plain mean over occupations: T1 fails	planted earliest 0.777761 latest 0.058369 vs hand 0.777761 0.045318
+PASSED	T1b toy with wage growth earliest	code 0.7777605162 hand 0.7777605162
+PASSED	T1b toy with wage growth latest	code 0.0393469398 hand 0.0393469398
+PASSED	T10 initial cost priced with 2016 wages: T1b fails	planted latest 0.054570 vs hand 0.039347
+PASSED	T11 US wage held at its 2016 level: T1b fails	planted latest 0.028983 vs hand 0.039347
+PASSED	T6 Bass 5/8 years	F(5) 0.500000000000 vs 0.5; F(8) 0.900000000000 vs 0.9
+PASSED	T6 Bass 16/28 years	F(16) 0.500000000000 vs 0.5; F(28) 0.900000000000 vs 0.9
+PASSED	T6 planted p and q swapped: fails	F(5) 0.972536 vs 0.5
+PASSED	T7 midpoint = (earliest + latest)/2, six bars of Exhibit 3, bound 1	largest gap 0.5 vs bound 1
+PASSED	T7 variant midpoint = earliest/2 fails (bound 0.75)	largest gap 1.0 vs bound 0.75
+PASSED	T8 limit case = row 438 potential	limit 0.212977429024 / 0.212977429024 vs 438 0.212977429024
+PASSED	stop: missing timeline row	no timeline for capability cap_x at level 2
+PASSED	stop: capability with no solution	activity a1 needs capabilities with no solution on record: ['cap_x']
+PASSED	T9 full-size made-up run	midpoint: 0.106436
+PASSED	T9 missing input stops	STOP, files missing: ['solutions.csv']
